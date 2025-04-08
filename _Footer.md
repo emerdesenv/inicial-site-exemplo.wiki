@@ -1,1 +1,1 @@
-Footer
+Todos os direitos reservados.
