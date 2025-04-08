@@ -1,1 +1,1 @@
-Welcome to the inicial-site-exemplo wiki!
+Site somente para exemplos simples de HTML, CSS e javaScript. Usando clean code e boas práticas de desenvolvimento.
